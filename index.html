@@ -8,40 +8,47 @@
 body {
   background: #17152b;
   color: white;
-  text-align: center;
   font-family: Arial;
-  padding: 20px;
+  text-align: center;
+  padding: 25px;
 }
 input {
-  padding: 12px;
-  width: 75%;
-  border-radius: 10px;
+  padding: 14px;
+  width: 85%;
+  border-radius: 12px;
+  border: none;
 }
 button {
-  padding: 12px;
+  padding: 13px;
+  margin: 10px;
   background: hotpink;
+  color: white;
   border: none;
   border-radius: 10px;
+}
+#reply {
+  background: #302b50;
+  padding: 18px;
+  border-radius: 12px;
 }
 </style>
 </head>
 <body>
 
 <h1>🌸 Sitara AI</h1>
-<p>হ্যালো! আমি তোমার AI বন্ধু ❤️</p>
+<p>হ্যালো! আমি সিতারা, তোমার AI বন্ধু ❤️</p>
 
-<input id="msg" placeholder="আমাকে কিছু বলো">
-<button onclick="send()">পাঠাও</button>
-
+<input id="msg" placeholder="আমাকে কিছু বলো...">
+<button onclick="send()">পাঠাও 💬</button>
 <p id="reply">আমি তোমার কথা শুনছি!</p>
 
 <script>
 function send() {
-  let msg = document.getElementById("msg").value;
-  if (!msg.trim()) return;
+  let message = document.getElementById("msg").value;
+  if (!message.trim()) return;
 
   document.getElementById("reply").innerText =
-    "তুমি বলেছো: " + msg + " ❤️";
+    "তুমি বলেছো: " + message + " ❤️";
 
   document.getElementById("msg").value = "";
 }
