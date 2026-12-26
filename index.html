@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sitara AI</title>
+<style>
+body {
+  background: #17152b;
+  color: white;
+  text-align: center;
+  font-family: Arial;
+  padding: 20px;
+}
+input {
+  padding: 12px;
+  width: 75%;
+  border-radius: 10px;
+}
+button {
+  padding: 12px;
+  background: hotpink;
+  border: none;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>🌸 Sitara AI</h1>
+<p>হ্যালো! আমি তোমার AI বন্ধু ❤️</p>
+
+<input id="msg" placeholder="আমাকে কিছু বলো">
+<button onclick="send()">পাঠাও</button>
+
+<p id="reply">আমি তোমার কথা শুনছি!</p>
+
+<script>
+function send() {
+  let msg = document.getElementById("msg").value;
+  if (!msg.trim()) return;
+
+  document.getElementById("reply").innerText =
+    "তুমি বলেছো: " + msg + " ❤️";
+
+  document.getElementById("msg").value = "";
+}
+</script>
+
+</body>
+</html>
